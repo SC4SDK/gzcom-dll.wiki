@@ -5,6 +5,6 @@ On top of having their own interface IDs, a service must also provide its own se
 For a service to be able to do work, it must also be added to the list of on-tick or on-idle services using `cIGZFrameWork::AddToTick` and `cIGZFrameWork::AddToOnIdle`, respectively. Likewise, a service can suspend this functionality by using `cIGZFrameWork::RemoveFromTick` and `cIGZFrameWork::RemoveFromOnIdle` respectively.
 
 ## See Also
-* [[Hooks]]
-* [[Messages]]
+* [[Hooks|Hook]]
+* [[Messages|Message]]
 * [List of Service Declarations](https://github.com/nsgomez/gzcom-dll/blob/master/gzcom-dll/include/GZServPtrs.h)
