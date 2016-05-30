@@ -19,7 +19,7 @@ Note that this wiki assumes a basic understanding of C++ and SimCity 4 modding c
 
 # Code Samples
 * [[Dissecting the Sample DLL]]
-* [[Paul Pedriana's reference code]]
+* [Paul Pedriana's reference code](https://github.com/nsgomez/gzcom-dll/tree/master/pedriana)
 
 # References
 * [List of Class IDs](https://github.com/nsgomez/gzcom-dll/blob/master/gzcom-dll/include/GZCLSIDDefs.h)
